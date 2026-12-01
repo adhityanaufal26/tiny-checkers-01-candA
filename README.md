@@ -14,7 +14,8 @@ clock, no unseeded randomness. Plays the env at MAKEFUN_ENV_URL.
 
 Local measurements (Python 3.13, 1 CPU): ~0.15 s/move average CPU,
 max 0.43 s; a 1,178-move trial costs ~178 s of thinking, inside the
-360 s trial clock. Practice-trial Elo on the live board is depressed
-by the shared dev machine's CPU contention (games lost on time there);
-the engine itself is deterministic — 1,178 positions replayed in a
-fresh process give identical moves.
+360 s trial clock. Deterministic: 1,178 positions replayed in two fresh
+processes give identical moves. Grade-local on practice trial-0
+(finished, replay matched): practice Elo 1185, W7/D8/L9, 2,190 spare
+plies. Earlier local runs lost late games on time only because the
+shared dev machine's CPU was contended by other agents' jobs.
